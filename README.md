@@ -1,4 +1,4 @@
-# Survey Apppnpm format
+# Survey App
 
 Personal starter template: Next.js, TypeScript (strict), Tailwind CSS,
 ESLint, Prettier and CI on GitHub Actions.
@@ -7,7 +7,7 @@ ESLint, Prettier and CI on GitHub Actions.
 
 ## Demo
 
-Live demo: _TODO_
+Live demo: https://survey-app-theta-eight.vercel.app/
 
 ## Stack
 
@@ -28,3 +28,8 @@ Requires Node 24 (see `.nvmrc`) and pnpm.
 ## Architecture decisions
 
 See `docs/adr/`.
+
+## Known limitations
+
+- The demo database runs on Neon's free plan and scales to zero after 5
+  minutes of inactivity, so the first request after a break can be slower.
