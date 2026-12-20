@@ -1,4 +1,4 @@
-# Next.js Starter
+# Survey Apppnpm format
 
 Personal starter template: Next.js, TypeScript (strict), Tailwind CSS,
 ESLint, Prettier and CI on GitHub Actions.
